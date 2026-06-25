@@ -99,6 +99,10 @@ Example Response:
 The best-performing model was deployed as the API.
 
 ---
+video demonstration of customer churn prediction model
+url: https://drive.google.com/file/d/1ePX_Exot0HMX7DsbXRoNoi7tRWO0xoeH/view?usp=drivesdk
+
+---
 
 ## Author
 
